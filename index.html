@@ -1,192 +1,310 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Caffeine Curfew | Support & Privacy</title>
-    <style>
-        :root {
-            --bg-color: #0f0f10; /* Deep Dark Background */
-            --card-bg: #1c1c1e;   /* iOS Dark Mode Card */
-            --text-main: #ffffff;
-            --text-sec: #a1a1a6;
-            --accent: #FF9500;    /* App Orange */
-            --divider: #38383a;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caffeine Curfew: Know When to Stop Drinking Coffee</title>
+<meta name="description" content="See how much caffeine is still active, test a drink before you have it, and find the latest time for your next cup. Free for iPhone, iPad and Apple Watch.">
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-        }
-
-        .container {
-            max-width: 700px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-
-        /* HEADER */
-        header {
-            text-align: center;
-            margin-bottom: 60px;
-        }
-        
-        .app-icon {
-            width: 100px;
-            height: 100px;
-            background: linear-gradient(135deg, #FFD60A, #FF9F0A);
-            border-radius: 22px;
-            margin: 0 auto 20px;
-            box-shadow: 0 10px 30px rgba(255, 159, 10, 0.3);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 40px;
-        }
-
-        h1 { font-size: 32px; margin-bottom: 10px; }
-        p.subtitle { color: var(--text-sec); font-size: 18px; }
-
-        /* NAV PILLS */
-        .nav-pills {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            margin-bottom: 50px;
-        }
-
-        .nav-pills a {
-            text-decoration: none;
-            color: var(--text-main);
-            background: var(--card-bg);
-            padding: 10px 20px;
-            border-radius: 20px;
-            font-weight: 600;
-            transition: 0.2s;
-        }
-
-        .nav-pills a:hover { background: var(--accent); color: #000; }
-
-        /* SECTIONS */
-        section {
-            background: var(--card-bg);
-            padding: 30px;
-            border-radius: 20px;
-            margin-bottom: 40px;
-            border: 1px solid var(--divider);
-        }
-
-        h2 { border-bottom: 1px solid var(--divider); padding-bottom: 15px; margin-top: 0; }
-        h3 { margin-top: 25px; color: var(--accent); font-size: 18px; }
-        ul { padding-left: 20px; color: var(--text-sec); }
-        li { margin-bottom: 10px; }
-        p { color: var(--text-sec); margin-bottom: 15px; }
-
-        .email-box {
-            background: rgba(255, 149, 0, 0.1);
-            border: 1px solid var(--accent);
-            color: var(--accent);
-            padding: 15px;
-            border-radius: 12px;
-            text-align: center;
-            font-weight: bold;
-            margin-top: 20px;
-        }
-
-        footer {
-            text-align: center;
-            color: var(--text-sec);
-            font-size: 14px;
-            padding-bottom: 40px;
-        }
-    </style>
+<link rel="canonical" href="https://garrettmichae1.github.io/CaffeineCurfew/">
+<meta name="apple-itunes-app" content="app-id=6757022559">
+<meta name="theme-color" content="#2f2a86">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Caffeine Curfew">
+<meta property="og:title" content="Caffeine Curfew: Know When to Stop Drinking Coffee">
+<meta property="og:description" content="See how much caffeine is still active, test a drink before you have it, and find the latest time for your next cup. Free for iPhone, iPad and Apple Watch.">
+<meta property="og:url" content="https://garrettmichae1.github.io/CaffeineCurfew/">
+<meta property="og:image" content="https://garrettmichae1.github.io/CaffeineCurfew/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two iPhones showing the Caffeine and Sleep screens of Caffeine Curfew, with the words Know when to stop drinking coffee.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="48x48" href="./assets/img/icon-48.png">
+<link rel="apple-touch-icon" href="./assets/img/icon-180.png">
+<link rel="stylesheet" href="./assets/site.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"Caffeine Curfew","url":"https://garrettmichae1.github.io/CaffeineCurfew/"},{"@context":"https://schema.org","@type":"MobileApplication","name":"Caffeine Curfew: Tracker","description":"See how much caffeine is still active, test a drink before you have it, and find the latest time for your next cup. Free for iPhone, iPad and Apple Watch.","url":"https://garrettmichae1.github.io/CaffeineCurfew/","installUrl":"https://apps.apple.com/us/app/caffeine-curfew-tracker/id6757022559","downloadUrl":"https://apps.apple.com/us/app/caffeine-curfew-tracker/id6757022559","applicationCategory":"HealthApplication","operatingSystem":"iOS 17.6 or later, iPadOS 17.6 or later, watchOS 26 or later","image":"https://garrettmichae1.github.io/CaffeineCurfew/assets/img/icon-180.png","screenshot":"https://garrettmichae1.github.io/CaffeineCurfew/assets/img/sleep-640.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Caffeine Curfew","url":"https://garrettmichae1.github.io/CaffeineCurfew/","logo":"https://garrettmichae1.github.io/CaffeineCurfew/assets/img/icon-180.png"}}]</script>
 </head>
 <body>
-
-    <div class="container">
-        <header>
-            <div class="app-icon">☕️</div>
-            <h1>Caffeine Curfew</h1>
-            <p class="subtitle">Master your intake. Protect your sleep.</p>
-        </header>
-
-        <div class="nav-pills">
-            <a href="#support">Support & FAQ</a>
-            <a href="#privacy">Privacy Policy</a>
-        </div>
-
-        <section id="support">
-            <h2>Support & FAQ</h2>
-            
-            <h3>How do I delete a drink?</h3>
-            <p>Go to your dashboard history list. Swipe left on any entry to delete it, or long-press the entry for more options.</p>
-
-            <h3>The Watch app isn't syncing.</h3>
-            <p>Ensure both your iPhone and Apple Watch have Bluetooth enabled. Open the app on both devices simultaneously to force an immediate sync. If problems persist, restart both devices.</p>
-
-            <h3>How do I manage my subscription?</h3>
-            <p>Subscriptions are handled securely by Apple. Go to your <strong>iPhone Settings > Apple ID > Subscriptions</strong> to cancel or change your plan.</p>
-
-            <h3>HealthKit Permissions</h3>
-            <p>If the graph isn't showing data, check your permissions. Go to <strong>iPhone Settings > Health > Data Access > Caffeine Curfew</strong> and ensure all switches are ON.</p>
-
-            <div class="email-box">
-                Need more help? Email us:<br>
-                <a href="mailto:garrettmichael07@icloud.com" style="color: #ff9f0a;">garrettmichael07@icloud.com</a>
-            </div>
-        </section>
-
-        <section id="privacy">
-            <h2>Privacy Policy</h2>
-            <p><strong>Last updated: December 28, 2026</strong></p>
-            <p>Caffeine Curfew works without an account. What you log stays on your devices unless you turn on the social features.</p>
-
-            <h3>1. Health data</h3>
-            <p>With your permission, the app reads data such as caffeine, water, sleep, time in daylight, heart rate and activity from Apple Health, and saves the caffeine and water you log. Your insights are calculated on your device. We never sell health data or use it for advertising.</p>
-
-            <h3>2. What stays on your devices</h3>
-            <p>Your drink history, sleep insights, habits and settings are stored on your iPhone and Apple Watch, in Apple Health if you allow it, and in your device backups if you use them.</p>
-
-            <h3>3. Friends and challenges (optional)</h3>
-            <p>If you sign in with Apple to use the social features, we store the following on our server, hosted by Supabase:</p>
-            <ul>
-                <li>An account identifier from Apple, and an email address if Apple provides one for sign-in</li>
-                <li>Your handle, display name, character, level, points and best streak</li>
-                <li>Your friends, the people you block and your invite code</li>
-                <li>Wins you share, such as streaks, plus your reactions, comments and challenge messages</li>
-                <li>Names, icons and streaks of the habits you share</li>
-                <li>For challenges you join: your daily result for that goal and whether you met it. Depending on the challenge, this can be your caffeine, sleep, daylight, water or habit total for that day</li>
-                <li>Reports you send us, your notification settings, your time zone, and a device token used to send notifications</li>
-            </ul>
-            <p>Friends can see your profile and what you share. Streaks, level-ups, new looks and your custom habits are shared by default. Caffeine curfew, sleep and daylight wins are off by default. You can change all of this in the app. People in a challenge can see each other's results and messages in it.</p>
-            <p>We use this data only to run these features. We don't sell it, and we don't use it for advertising or tracking.</p>
-
-            <h3>4. Keeping and deleting data</h3>
-            <p>Notifications are deleted after about 60 days and feed posts after about 90 days, unless a report about them is still open. Other social data is kept while you have an account. You can delete your account in the app at any time, which deletes your social data from our server.</p>
-
-            <h3>5. Location</h3>
-            <p>If you allow it, the app uses your location to get local weather and daylight conditions from Apple Weather. We don't store your location on our server.</p>
-
-            <h3>6. Other services</h3>
-            <ul>
-                <li>When you scan a barcode, the barcode number is sent to Open Food Facts to look up the product.</li>
-                <li>If you download the optional on-device assistant model, the download comes from Hugging Face or Apple.</li>
-                <li>Purchases are handled by Apple.</li>
-                <li>Apple may give us anonymous crash and usage statistics.</li>
-            </ul>
-
-            <h3>7. Contact</h3>
-            <p>Questions or requests: <a href="mailto:garrettmichael07@icloud.com" style="color: #ff9f0a;">garrettmichael07@icloud.com</a></p>
-        </section>
-
-        <footer>
-            &copy; 2025 Caffeine Curfew. All rights reserved.
-        </footer>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="./"><img src="./assets/img/icon-160.webp" alt="" width="36" height="36">Caffeine Curfew</a>
+  <nav aria-label="Main">
+    <a href="./caffeine-cutoff-time/">Calculator</a>
+    <a href="#pro">Pricing</a>
+    <a href="#support">Support</a>
+    <a href="#privacy">Privacy</a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <svg class="hero-curve" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C180 90 300 210 520 280S860 350 1000 362V400H0Z" fill="#fff" opacity=".08"/><path d="M0 40C180 90 300 210 520 280S860 350 1000 362" fill="none" stroke="#ffc58f" stroke-width="4" vector-effect="non-scaling-stroke"/></svg>
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>Know when to stop drinking coffee.</h1>
+      <p class="lead">Caffeine Curfew shows how much caffeine is still active, whether it will be gone by bedtime, and the latest time for your next cup.</p>
+      <a class="cta" href="https://apps.apple.com/us/app/caffeine-curfew-tracker/id6757022559">Get it free on the App Store</a>
+      <p class="fine">For iPhone, iPad and Apple Watch. No account needed.</p>
     </div>
+    <div class="duo">
+      <div class="phone"><img src="./assets/img/caffeine-360.webp" srcset="./assets/img/caffeine-360.webp 360w, ./assets/img/caffeine-640.webp 640w" sizes="252px" width="360" height="783" alt="The Caffeine screen, showing 22 mg still active and one-tap buttons for coffee, espresso and energy drinks."></div>
+      <div class="phone"><img src="./assets/img/sleep-360.webp" srcset="./assets/img/sleep-360.webp 360w, ./assets/img/sleep-640.webp 640w" sizes="290px" width="360" height="783" fetchpriority="high" alt="The Sleep screen. Tonight is on track with a score of 79, about 18 mg is expected at 11 PM, and last call is 12:18 PM."></div>
+    </div>
+  </div>
+</section>
 
+<section class="band try" id="try">
+  <div class="wrap">
+    <h2>Can I have one more?</h2>
+    <p class="lead">Pick a drink and a time, and see what it does to tonight. The app runs the same math on everything you’ve had today.</p>
+    <div class="calc" id="calc">
+  <form class="calc-in" onsubmit="return false">
+    <fieldset>
+      <legend>Your drink</legend>
+      <div class="chips">
+        <label><input type="radio" name="drink" value="63"><span>Espresso<b>63 mg</b></span></label>
+        <label><input type="radio" name="drink" value="95" checked><span>Coffee<b>95 mg</b></span></label>
+        <label><input type="radio" name="drink" value="160"><span>Energy drink<b>160 mg</b></span></label>
+        <label><input type="radio" name="drink" value="200"><span>Large coffee<b>200 mg</b></span></label>
+      </div>
+      <div class="pair">
+        <label for="mg">Caffeine in mg</label><input id="mg" type="number" inputmode="numeric" min="1" max="800" step="1" value="95">
+        <label for="bed">Bedtime</label><input id="bed" type="time" value="23:00" required>
+      </div>
+    </fieldset>
+    <label class="slide" for="when">When you drink it <output id="whenOut" for="when">3:00 PM</output></label>
+    <input id="when" type="range" min="300" max="1380" step="15" value="900">
+    <details>
+      <summary>Adjust for your body</summary>
+      <label class="slide" for="half">Half-life <output id="halfOut" for="half">5 hours</output></label>
+      <input id="half" type="range" min="3" max="10" step="0.5" value="5">
+      <label class="slide" for="line">Sleep line <output id="lineOut" for="line">25 mg</output></label>
+      <input id="line" type="range" min="5" max="50" step="5" value="25">
+      <p class="hint">The sleep line is how much caffeine you are happy to have left at bedtime. There is no official number. 25 mg is our starting point here. The app starts at a stricter 10 mg.</p>
+    </details>
+  </form>
+  <div class="calc-out">
+    <p class="verdict" id="verdict" role="status">A 95 mg coffee at 3:00 PM leaves about 31 mg at 11:00 PM.</p>
+    <svg id="chart" viewBox="0 0 560 250" role="img" aria-label="Estimated caffeine from the drink until bedtime"></svg>
+    <dl>
+      <div><dt>Left at bedtime</dt><dd id="atBed">31 mg</dd></div>
+      <div><dt>Last call for this drink</dt><dd id="lastCall">1:20 PM</dd></div>
+    </dl>
+    <noscript><p>The calculator needs JavaScript. The <a href="./caffeine-cutoff-time/#table">cutoff table</a> works without it.</p></noscript>
+  </div>
+</div>
+
+  </div>
+</section>
+
+
+<section class="band offer signup" id="offer">
+  <div class="wrap">
+    <h2>3 months of Pro, free</h2>
+    <p class="lead">Join the email list and we’ll send you a code for 3 months of Pro. You’ll also get update emails about Caffeine Curfew, about once a month at most.</p>
+    <form action="https://app.kit.com/forms/10401244/subscriptions" method="post">
+      <div><label for="email-address">Email address</label><input id="email-address" type="email" name="email_address" autocomplete="email" required></div>
+      <button class="cta" type="submit">Email me my code</button>
+    </form>
+    <p>Confirm your address in the email we send, then open your code on your iPhone or iPad. Unsubscribe anytime and keep your free months.</p>
+    <p><strong>What happens after three months:</strong> Pro ends by itself. It does not renew and you are not charged. You go back to the free app, your logs stay on your phone, and you only pay if you choose a plan later.</p>
+    <p>For people who haven’t subscribed to Pro before. One per person, while codes last. Needs an Apple Account. Kit sends the emails for us. We never sell your address or connect it to what you log in the app. See the <a href="#privacy">privacy policy</a>, or email <a href="mailto:gmichaelw@icloud.com">gmichaelw@icloud.com</a> for help.</p>
+  </div>
+</section>
+
+
+<section class="band split dark sleep">
+  <div class="wrap">
+    <div>
+      <h2>A last call learned from your own nights</h2>
+      <p class="lead">“No coffee after 2” treats a cup of tea and a giant cold brew the same, and treats everyone’s body the same. Caffeine Curfew works backwards from your bedtime.</p>
+      <ul class="points">
+        <li><h3>It studies your better nights</h3><p>Log your sleep and the app looks at the nights you slept at least your average, then finds how long before bed you had stopped. That gap becomes your last call. Until you log a night, it estimates one from caffeine’s half-life.</p></li>
+        <li><h3>A nightly score with a reason</h3><p>The sleep score weighs how much caffeine will be left at bedtime, when it clears and how you’ve been sleeping. It tells you why, and says so when it’s still learning.</p></li>
+        <li><h3>Test a drink before you have it <span class="pro">Pro</span></h3><p>Slide a drink to any time today and watch tonight’s curve change. Every one of your drinks gets its own last call.</p></li>
+        <li><h3>See how your heart responds <span class="pro">Pro</span></h3><p>With heart-rate data in Apple Health, the app compares the hours after a drink with your own baseline. You see an estimated lift, when it peaked and how long it took to settle.</p></li>
+      </ul>
+    </div>
+    <div class="phone"><img loading="lazy" src="./assets/img/sleep-640.webp" width="640" height="1391" alt="The Sleep screen with tonight’s caffeine curve, a score of 79 and a last call of 12:18 PM."></div>
+  </div>
+</section>
+
+<section class="band split flip light">
+  <div class="wrap">
+    <div>
+      <h2>Light sets your body clock, so it’s in here too</h2>
+      <p class="lead">Caffeine is only part of a good night. Bright light in the morning tends to move your body clock earlier, and bright light late in the evening tends to push it later, <a href="https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod2/19.html">according to the CDC’s NIOSH</a>.</p>
+      <ul class="points">
+        <li><h3>Time your light outside</h3><p>Tap start when you step out, or log it later. Morning and evening count toward separate goals, with gentle reminders if you want them.</p></li>
+        <li><h3>Or let your watch count it <span class="pro">Pro</span></h3><p>Import Time in Daylight from Apple Health, from an Apple Watch that records it.</p></li>
+      </ul>
+    </div>
+    <div class="phone"><img loading="lazy" src="./assets/img/rhythm-640.webp" width="640" height="1391" alt="The Rhythm screen, with 24 minutes of morning light and 12 minutes of evening light today."></div>
+  </div>
+</section>
+
+<section class="band split habits">
+  <div class="wrap">
+    <div>
+      <h2>Swap the 4 PM coffee for something</h2>
+      <p class="lead">Cutting back is easier with something to do instead. Track water, reading, stretching, workouts or a habit of your own, right next to your caffeine.</p>
+      <ul class="points">
+        <li><h3>One tap, any kind of habit</h3><p>Count it, time it, tick off steps or just mark it done. Streaks keep going across the week.</p></li>
+        <li><h3>A buddy who lives your day</h3><p>Good days earn points to dress up a little character who takes coffee breaks and sleeps when you do. Points have no cash value.</p></li>
+      </ul>
+    </div>
+    <div class="phone"><img loading="lazy" src="./assets/img/habits-640.webp" width="640" height="1391" alt="The Habits screen, with water, reading, meditation, stretching and workouts, and three of four done today."></div>
+  </div>
+</section>
+
+<section class="band split flip hub">
+  <div class="wrap">
+    <div>
+      <h2>Challenge a friend to sleep more</h2>
+      <p class="lead">Go head to head or work toward a shared target on no caffeine after a set time, hours slept, morning light, water or any habit.</p>
+      <ul class="points">
+        <li><h3>Results come from your logs</h3><p>There’s no separate check-in. The app works out each day’s result and shares only that goal’s number with the people in the challenge.</p></li>
+        <li><h3>Entirely optional</h3><p>Friends need Sign in with Apple. The rest of the app never asks for an account, and you can hide the whole tab in Settings.</p></li>
+      </ul>
+    </div>
+    <div class="phone"><img loading="lazy" src="./assets/img/compete-640.webp" width="640" height="1391" alt="The Hub screen, with a character, friends and a challenge invite."></div>
+  </div>
+</section>
+
+<section class="band dark watch">
+  <div class="wrap">
+    <h2>Log it before the cup is empty</h2>
+    <p class="lead">Drinks, habits and light work from your wrist. Or say “Hey Siri, tell Caffeine Curfew I had coffee.” Scan a barcode, tap a preset, or look up one of the coffee shop, energy drink and pre-workout entries built in.</p>
+    <div class="watches">
+      <figure><img loading="lazy" src="./assets/img/watch-today.webp" width="416" height="496" alt="Apple Watch showing 49 mg of caffeine, clear for sleep, with light and sleep below."><figcaption>Your day at a glance</figcaption></figure>
+      <figure><img loading="lazy" src="./assets/img/watch-caffeine.webp" width="416" height="496" alt="Apple Watch showing 49 mg active and 25 mg expected at an 11 PM bedtime."><figcaption>What’s still active</figcaption></figure>
+      <figure><img loading="lazy" src="./assets/img/watch-habits.webp" width="416" height="496" alt="Apple Watch showing habits, with buttons to add water and mark vitamins done."><figcaption>Habits in one tap</figcaption></figure>
+    </div>
+    <p>The watch app needs watchOS 26 or later.</p>
+  </div>
+</section>
+
+<section class="band" id="pro">
+  <div class="wrap">
+    <h2>The core app is free. Pro makes it personal.</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <ul>
+          <li>Log any drink with presets, the drink list or a barcode</li>
+          <li>Live caffeine curve on a standard 5-hour half-life</li>
+          <li>Sleep score and last call from nights you log yourself</li>
+          <li>Morning and evening light timer</li>
+          <li>Habits, streaks and your buddy</li>
+          <li>Friends and challenges</li>
+          <li>Apple Watch app, Siri and Shortcuts</li>
+          <li>The last 30 days of your caffeine history</li>
+        </ul>
+        <a class="cta" href="https://apps.apple.com/us/app/caffeine-curfew-tracker/id6757022559">Get it free on the App Store</a>
+      </div>
+      <div class="plan dark">
+        <h3>Pro</h3>
+        <ul>
+          <li>The “Can I have one more?” simulator</li>
+          <li>Your own half-life (3 to 10 hours), sleep line and daily limit</li>
+          <li>Apple Health: save caffeine and water, import sleep and daylight</li>
+          <li>Heart-rate response after caffeine</li>
+          <li>Last call alert an hour ahead</li>
+          <li>Hydration tracking and focus forecast</li>
+          <li>All widgets for iPhone and Apple Watch</li>
+          <li>Up to 12 months of caffeine history</li>
+        </ul>
+        <div class="prices"><div><b>$0.99</b><span>a month</span></div><div><b>$7.99</b><span>a year</span></div><div><b>$14.99</b><span>once, for life</span></div></div>
+        <p class="fine">US prices on December 29, 2026. The App Store shows yours. Monthly and yearly plans renew until you cancel.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band guides">
+  <div class="wrap">
+    <h2>Caffeine, worked out</h2>
+    <ul>
+      <li><a href="./caffeine-cutoff-time/"><h3>When should I stop drinking caffeine?</h3><p>A calculator for your bedtime, and what the sleep studies found.</p></a></li>
+      <li><a href="./caffeine-half-life/"><h3>How long does caffeine stay in your system?</h3><p>What’s left hour by hour, and why your half-life isn’t your friend’s.</p></a></li>
+      <li><a href="./caffeine-in-drinks/"><h3>How much caffeine is in my drink?</h3><p>Coffee, tea, energy drinks and cola, and what remains at bedtime.</p></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band info" id="support">
+  <div class="wrap">
+    <h2>Support &amp; FAQ</h2>
+    <div class="cols">
+      <div><h3>How do I delete a drink?</h3><p>Go to your dashboard history list. Swipe left on any entry to delete it, or long-press the entry for more options.</p></div>
+      <div><h3>The Watch app isn't syncing.</h3><p>Ensure both your iPhone and Apple Watch have Bluetooth enabled. Open the app on both devices simultaneously to force an immediate sync. If problems persist, restart both devices.</p></div>
+      <div><h3>How do I manage my subscription?</h3><p>Subscriptions are handled securely by Apple. Go to your <strong>iPhone Settings > Apple ID > Subscriptions</strong> to cancel or change your plan.</p></div>
+      <div><h3>HealthKit Permissions</h3><p>If the graph isn't showing data, check your permissions. Go to <strong>iPhone Settings > Health > Data Access > Caffeine Curfew</strong> and ensure all switches are ON.</p></div>
+    </div>
+    <p><strong>Need more help? Email us:</strong> <a href="mailto:gmichaelw@icloud.com">gmichaelw@icloud.com</a></p>
+  </div>
+</section>
+
+<section class="band info" id="privacy">
+  <div class="wrap">
+    <h2>Privacy Policy</h2>
+    <p><strong>Last updated: December 29, 2026</strong></p>
+    <p>Caffeine Curfew works without an account. What you log stays on your devices unless you turn on the social features.</p>
+    <div class="cols">
+      <div><h3>1. Health data</h3>
+      <p>With your permission, the app reads data such as caffeine, water, sleep, time in daylight, heart rate and activity from Apple Health, and saves the caffeine and water you log. Your insights are calculated on your device. We never sell health data or use it for advertising.</p></div>
+      <div><h3>2. What stays on your devices</h3>
+      <p>Your drink history, sleep insights, habits and settings are stored on your iPhone and Apple Watch, in Apple Health if you allow it, and in your device backups if you use them.</p></div>
+      <div><h3>3. Friends and challenges (optional)</h3>
+      <p>If you sign in with Apple to use the social features, we store the following on our server, hosted by Supabase:</p>
+      <ul>
+      <li>An account identifier from Apple, and an email address if Apple provides one for sign-in</li>
+      <li>Your handle, display name, character, level, points and best streak</li>
+      <li>Your friends, the people you block and your invite code</li>
+      <li>Wins you share, such as streaks, plus your reactions, comments and challenge messages</li>
+      <li>Names, icons and streaks of the habits you share</li>
+      <li>For challenges you join: your daily result for that goal and whether you met it. Depending on the challenge, this can be your caffeine, sleep, daylight, water or habit total for that day</li>
+      <li>Reports you send us, your notification settings, your time zone, and a device token used to send notifications</li>
+      </ul>
+      <p>Friends can see your profile and what you share. Streaks, level-ups, new looks and your custom habits are shared by default. Caffeine curfew, sleep and daylight wins are off by default. You can change all of this in the app. People in a challenge can see each other's results and messages in it.</p>
+      <p>We use this data only to run these features. We don't sell it, and we don't use it for advertising or tracking.</p></div>
+      <div><h3>4. Keeping and deleting data</h3>
+      <p>Notifications are deleted after about 60 days and feed posts after about 90 days, unless a report about them is still open. Other social data is kept while you have an account. You can delete your account in the app at any time, which deletes your social data from our server.</p></div>
+      <div><h3>5. Location</h3>
+      <p>If you allow it, the app uses your location to get local weather and daylight conditions from Apple Weather. We don't store your location on our server.</p></div>
+      <div><h3>6. Other services</h3>
+      <ul>
+      <li>When you scan a barcode, the barcode number is sent to Open Food Facts to look up the product.</li>
+      <li>If you download the optional on-device assistant model, the download comes from Hugging Face or Apple.</li>
+      <li>Purchases are handled by Apple.</li>
+      <li>Apple may give us anonymous crash and usage statistics.</li>
+      </ul></div>
+      <div><h3>7. Contact</h3>
+      <p>Questions or requests: <a href="mailto:gmichaelw@icloud.com">gmichaelw@icloud.com</a></p></div>
+
+      <div><h3>8. Email updates (optional)</h3>
+      <p>If you join our email list on this website, we collect your email address and the date and time you signed up and confirmed. We use them to send you your code for free months of Pro and update emails about Caffeine Curfew. The list is stored by Kit, the service that sends the emails. Kit also processes technical data such as your IP address, and may record whether emails are opened and links are clicked. We only add you to the list after you confirm.</p>
+      <p>The list is separate from the app. We don't connect your address to anything you log, and we don't sell or share it for advertising. You can unsubscribe with the link in any email. Unsubscribing doesn't end your free months. To have your address deleted completely, email us and we'll do it within 30 days.</p></div>
+
+    </div>
+  </div>
+</section>
+
+<script src="./assets/calc.js" defer></script>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="./caffeine-cutoff-time/">Caffeine cutoff time</a>
+      <a href="./caffeine-half-life/">Caffeine half-life</a>
+      <a href="./caffeine-in-drinks/">Caffeine in drinks</a>
+      <a href="#support">Support</a>
+      <a href="#privacy">Privacy policy</a>
+      <a href="https://apps.apple.com/us/app/caffeine-curfew-tracker/id6757022559">App Store</a>
+    </nav>
+    <p>Caffeine Curfew is for general wellness and information only. It is not a medical device and does not provide medical advice. Its numbers are estimates, not measurements. Talk to a healthcare professional about caffeine, sleep or health concerns.</p>
+    <p>&copy; 2026 Caffeine Curfew. App Store, Apple Watch, iPhone, iPad and Siri are trademarks of Apple Inc.</p>
+  </div>
+</footer>
 </body>
 </html>

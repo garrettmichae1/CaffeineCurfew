@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caffeine Cutoff Time Calculator: When to Stop Before Bed</title>
+<meta name="description" content="Enter your drink and your bedtime to get the latest time for your last coffee, with the formula and the sleep studies behind it.">
+
+<link rel="canonical" href="https://garrettmichae1.github.io/CaffeineCurfew/caffeine-cutoff-time/">
+<meta name="apple-itunes-app" content="app-id=6757022559">
+<meta name="theme-color" content="#2f2a86">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Caffeine Curfew">
+<meta property="og:title" content="Caffeine Cutoff Time Calculator: When to Stop Before Bed">
+<meta property="og:description" content="Enter your drink and your bedtime to get the latest time for your last coffee, with the formula and the sleep studies behind it.">
+<meta property="og:url" content="https://garrettmichae1.github.io/CaffeineCurfew/caffeine-cutoff-time/">
+<meta property="og:image" content="https://garrettmichae1.github.io/CaffeineCurfew/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Two iPhones showing the Caffeine and Sleep screens of Caffeine Curfew, with the words Know when to stop drinking coffee.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="48x48" href="../assets/img/icon-48.png">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","headline":"Caffeine Cutoff Time Calculator: When to Stop Before Bed","description":"Enter your drink and your bedtime to get the latest time for your last coffee, with the formula and the sleep studies behind it.","url":"https://garrettmichae1.github.io/CaffeineCurfew/caffeine-cutoff-time/","image":"https://garrettmichae1.github.io/CaffeineCurfew/assets/img/og.jpg","datePublished":"2026-12-29","dateModified":"2026-12-29","author":{"@type":"Organization","name":"Caffeine Curfew","url":"https://garrettmichae1.github.io/CaffeineCurfew/","logo":"https://garrettmichae1.github.io/CaffeineCurfew/assets/img/icon-180.png"},"publisher":{"@type":"Organization","name":"Caffeine Curfew","url":"https://garrettmichae1.github.io/CaffeineCurfew/","logo":"https://garrettmichae1.github.io/CaffeineCurfew/assets/img/icon-180.png"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Caffeine Curfew","item":"https://garrettmichae1.github.io/CaffeineCurfew/"},{"@type":"ListItem","position":2,"name":"Caffeine cutoff time","item":"https://garrettmichae1.github.io/CaffeineCurfew/caffeine-cutoff-time/"}]}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="../"><img src="../assets/img/icon-160.webp" alt="" width="36" height="36">Caffeine Curfew</a>
+  <nav aria-label="Main">
+    <a href="../caffeine-cutoff-time/">Calculator</a>
+    <a href="../#pro">Pricing</a>
+    <a href="../#support">Support</a>
+    <a href="../#privacy">Privacy</a>
+  </nav>
+</header>
+<main id="main">
+<section class="band article-hero"><div class="wrap">
+  <h1>When should you stop drinking caffeine?</h1>
+  <p class="lead">For one regular coffee, somewhere between 4 and 9 hours before bed, depending on which study you follow and how your body handles it. Bigger drinks need much longer. Work out your own time below.</p>
+</div></section>
+<section class="band try"><div class="wrap"><h2>Your cutoff time</h2><div class="calc" id="calc">
+  <form class="calc-in" onsubmit="return false">
+    <fieldset>
+      <legend>Your drink</legend>
+      <div class="chips">
+        <label><input type="radio" name="drink" value="63"><span>Espresso<b>63 mg</b></span></label>
+        <label><input type="radio" name="drink" value="95" checked><span>Coffee<b>95 mg</b></span></label>
+        <label><input type="radio" name="drink" value="160"><span>Energy drink<b>160 mg</b></span></label>
+        <label><input type="radio" name="drink" value="200"><span>Large coffee<b>200 mg</b></span></label>
+      </div>
+      <div class="pair">
+        <label for="mg">Caffeine in mg</label><input id="mg" type="number" inputmode="numeric" min="1" max="800" step="1" value="95">
+        <label for="bed">Bedtime</label><input id="bed" type="time" value="23:00" required>
+      </div>
+    </fieldset>
+    <label class="slide" for="when">When you drink it <output id="whenOut" for="when">3:00 PM</output></label>
+    <input id="when" type="range" min="300" max="1380" step="15" value="900">
+    <details>
+      <summary>Adjust for your body</summary>
+      <label class="slide" for="half">Half-life <output id="halfOut" for="half">5 hours</output></label>
+      <input id="half" type="range" min="3" max="10" step="0.5" value="5">
+      <label class="slide" for="line">Sleep line <output id="lineOut" for="line">25 mg</output></label>
+      <input id="line" type="range" min="5" max="50" step="5" value="25">
+      <p class="hint">The sleep line is how much caffeine you are happy to have left at bedtime. There is no official number. 25 mg is our starting point here. The app starts at a stricter 10 mg.</p>
+    </details>
+  </form>
+  <div class="calc-out">
+    <p class="verdict" id="verdict" role="status">A 95 mg coffee at 3:00 PM leaves about 31 mg at 11:00 PM.</p>
+    <svg id="chart" viewBox="0 0 560 250" role="img" aria-label="Estimated caffeine from the drink until bedtime"></svg>
+    <dl>
+      <div><dt>Left at bedtime</dt><dd id="atBed">31 mg</dd></div>
+      <div><dt>Last call for this drink</dt><dd id="lastCall">1:20 PM</dd></div>
+    </dl>
+    <noscript><p>The calculator needs JavaScript. The <a href="../caffeine-cutoff-time/#table">cutoff table</a> works without it.</p></noscript>
+  </div>
+</div>
+</div></section>
+<section class="band"><div class="prose">
+  <h2 id="table">Last call for common drinks</h2>
+  <p>The latest time each drink still falls to your sleep line by bedtime, assuming a 5-hour half-life and nothing else that day.</p>
+  <div class="tablebox"><table><thead><tr><th scope="col">Drink</th><th scope="col">Bed 10 PM, 25 mg line</th><th scope="col">Bed 11 PM, 25 mg line</th><th scope="col">Bed 11 PM, 50 mg line</th></tr></thead><tbody>
+<tr><th scope="row">Espresso, 63 mg</th><td>3:15 PM</td><td>4:15 PM</td><td>9:15 PM</td></tr>
+<tr><th scope="row">Coffee, 95 mg</th><td>12:20 PM</td><td>1:20 PM</td><td>6:20 PM</td></tr>
+<tr><th scope="row">Energy drink, 160 mg</th><td>8:35 AM</td><td>9:35 AM</td><td>2:35 PM</td></tr>
+<tr><th scope="row">Large coffee, 200 mg</th><td>7:00 AM</td><td>8:00 AM</td><td>1:00 PM</td></tr>
+  </tbody></table></div>
+  <p>The dose matters as much as the clock. Every time you double the caffeine, your last call moves one half-life earlier.</p>
+
+  <h2>What the studies found</h2>
+  <p><strong>A review of 24 studies (2023).</strong> Caffeine cut total sleep by 45 minutes on average. To avoid losing sleep, the authors put a cup of coffee with 107 mg at least 8.8 hours before bed, and a 217.5 mg pre-workout at least 13.2 hours before. <a href="https://pubmed.ncbi.nlm.nih.gov/36870101/">Gardiner et al., Sleep Medicine Reviews</a></p>
+  <p><strong>100 mg against 400 mg (2025).</strong> In 23 young men, 100 mg had no significant effect on sleep even 4 hours before bed. A single 400 mg dose disturbed sleep up to 12 hours before. People also weren’t good at noticing the effect themselves. <a href="https://pubmed.ncbi.nlm.nih.gov/39377163/">Gardiner et al., Sleep</a></p>
+  <p><strong>400 mg, 6 hours before bed (2013).</strong> In 12 people, a sleep monitor recorded more than an hour less sleep than with a placebo. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807/">Drake et al., Journal of Clinical Sleep Medicine</a></p>
+  <p>The first two disagree about a single coffee, which is why one fixed rule can’t suit everyone. The last two were also small studies.</p>
+
+  <h2>How the calculator works</h2>
+  <p class="formula">Last call = bedtime − half-life × log₂(caffeine ÷ sleep line)</p>
+  <p>It counts the whole drink at once, then halves it every half-life. Real absorption takes a little time, and food, medicines and genetics change the rest, so treat the answer as an estimate.</p>
+  <p>The sleep line is a choice, not a medical limit. No official body sets a caffeine level that is safe for sleep. If a drink that “fits” still keeps you up, lower the line or raise the half-life.</p>
+
+  <h2>Finding your own cutoff</h2>
+  <ol>
+    <li>Keep your usual drinks for a week, and note the time of the last one and how you slept.</li>
+    <li>For the next week, move the last one two hours earlier. Change nothing else.</li>
+    <li>Compare the two weeks, not two single nights.</li>
+  </ol>
+  <p>Caffeine Curfew does this comparison for you. Log your drinks and your sleep, and it bases your last call on the nights you slept best.</p>
+</div></section>
+<section class="band dark end"><div class="wrap"><h2>Have it worked out for every drink</h2><p class="lead">The app adds up everything you’ve had today and keeps your last call on your phone and your wrist.</p><a class="cta" href="https://apps.apple.com/us/app/caffeine-curfew-tracker/id6757022559">Get it free on the App Store</a></div></section>
+<script src="../assets/calc.js" defer></script>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="../caffeine-cutoff-time/">Caffeine cutoff time</a>
+      <a href="../caffeine-half-life/">Caffeine half-life</a>
+      <a href="../caffeine-in-drinks/">Caffeine in drinks</a>
+      <a href="../#support">Support</a>
+      <a href="../#privacy">Privacy policy</a>
+      <a href="https://apps.apple.com/us/app/caffeine-curfew-tracker/id6757022559">App Store</a>
+    </nav>
+    <p>Caffeine Curfew is for general wellness and information only. It is not a medical device and does not provide medical advice. Its numbers are estimates, not measurements. Talk to a healthcare professional about caffeine, sleep or health concerns.</p>
+    <p>&copy; 2026 Caffeine Curfew. App Store, Apple Watch, iPhone, iPad and Siri are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>

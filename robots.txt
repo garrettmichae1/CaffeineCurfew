@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://garrettmichae1.github.io/CaffeineCurfew/sitemap.xml
